@@ -1,0 +1,9 @@
+package com.app.model;
+
+public class Animal {
+
+	private int animalid;
+	private String name;
+	private Breed br;
+	
+}

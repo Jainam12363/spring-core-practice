@@ -1,0 +1,25 @@
+package com.app.model;
+
+public class Animal {
+
+	private int animalid;
+	private String name;
+	private Breed br;
+	public Animal(int animalid, String name, Breed br) {
+		super();
+		this.animalid = animalid;
+		this.name = name;
+		this.br = br;
+	}
+	public int getAnimalid() {
+		return animalid;
+	}
+	public String getName() {
+		return name;
+	}
+	public Breed getBr() {
+		return br;
+	}
+	
+	
+}

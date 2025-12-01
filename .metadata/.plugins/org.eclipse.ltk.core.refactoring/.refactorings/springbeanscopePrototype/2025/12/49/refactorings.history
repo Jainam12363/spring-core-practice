@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;springbeanscopePrototype&apos; to &apos;com.app&apos;&#x0D;&#x0A;- Original project: &apos;springbeanscopePrototype&apos;&#x0D;&#x0A;- Original element: &apos;springbeanscopePrototype/src/main/java/springbeanscopePrototype&apos;&#x0D;&#x0A;- Renamed element: &apos;springbeanscopePrototype/src/main/java/com.app&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;springbeanscopePrototype&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;springbeanscopePrototype" name="com.app" qualified="false" references="true" stamp="1764829230607" textual="false" version="1.0"/>
+</session>

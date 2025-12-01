@@ -1,0 +1,8 @@
+package com.app.model;
+
+public class Address {
+
+	
+	private String cityname;
+	private int pincode;
+}

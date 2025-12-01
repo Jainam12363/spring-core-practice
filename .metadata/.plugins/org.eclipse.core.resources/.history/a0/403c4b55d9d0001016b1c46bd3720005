@@ -1,0 +1,8 @@
+package springbeanscopePrototype;
+
+public class Student {
+
+	public Student() {
+		System.out.println("Student class constructor");
+	}
+}

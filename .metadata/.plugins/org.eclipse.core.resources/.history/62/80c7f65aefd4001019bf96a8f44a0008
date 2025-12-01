@@ -1,0 +1,12 @@
+package com.app;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+public class Student {
+
+	private int rollno;
+	private String name;
+	
+	@Autowired
+	private Address adr;
+}

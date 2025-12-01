@@ -1,0 +1,9 @@
+package com.app;
+
+public class User {
+
+	public User() {
+		System.out.println("This is user class constructor.");
+	}
+	
+}

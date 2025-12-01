@@ -1,0 +1,9 @@
+package com.app.model;
+
+public class MyCollection {
+	
+	private List mylist; 
+	private Set myset;
+	private Map mymap;
+
+}

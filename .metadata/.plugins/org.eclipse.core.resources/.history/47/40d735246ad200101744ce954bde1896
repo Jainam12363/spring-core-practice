@@ -1,0 +1,23 @@
+package com.app.model;
+
+import java.util.Map;
+
+public class Animal {
+
+	private int animalid;
+	private String name;
+	private Breed br;
+	private Map mymap;
+	
+	public Animal(int animalid, String name, Breed br, Map mymap) {
+		super();
+		this.animalid = animalid;
+		this.name = name;
+		this.br = br;
+		this.mymap = mymap;
+	}
+	
+	
+	
+	
+}
